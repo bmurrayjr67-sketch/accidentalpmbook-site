@@ -72,4 +72,16 @@ footer .bar{display:block}
  a{color:inherit;text-decoration:none}
 }
 
-.signup{margin:2.5rem 0 0;max-width:34rem}
+.signup{margin:2.75rem 0 0;max-width:34rem;border-top:1px solid var(--mist);padding-top:.5rem}
+.signup .ml-form-embedContainer .ml-form-align-center{text-align:left!important}
+.signup .ml-form-embedContainer .ml-form-embedWrapper{background:transparent!important;display:block!important;width:100%!important;max-width:none!important;border:0!important;border-radius:0!important}
+.signup .ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,.signup .ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody{padding:0!important}
+.signup .ml-form-embedContainer h4{font-family:Archivo,system-ui,sans-serif!important;font-size:1.35rem!important;font-weight:700!important;color:var(--navy)!important;text-align:left!important;line-height:1.15!important;margin:1.6rem 0 .6rem!important}
+.signup .ml-form-embedContainer .ml-form-embedContent p,.signup .ml-form-embedContainer .ml-form-successContent p{font-family:"Source Serif 4",Georgia,serif!important;font-size:1rem!important;line-height:1.6!important;color:var(--ink)!important;text-align:left!important;margin:0 0 1rem!important}
+.signup .ml-form-embedContainer .ml-form-fieldRow input.form-control{font-family:Archivo,system-ui,sans-serif!important;font-size:1rem!important;color:var(--ink)!important;background:var(--white)!important;border:1px solid var(--slate)!important;border-radius:4px!important;padding:.7rem .8rem!important;height:auto!important}
+.signup .ml-form-embedContainer .ml-form-fieldRow input.form-control::placeholder{color:var(--slate)!important;opacity:1}
+.signup .ml-form-embedContainer .ml-form-fieldRow input.form-control:focus-visible{outline:3px solid var(--signal)!important;outline-offset:2px}
+.signup .ml-form-embedContainer .ml-form-embedSubmit{margin:.9rem 0 0!important}
+.signup .ml-form-embedContainer .ml-form-embedSubmit button{font-family:Archivo,system-ui,sans-serif!important;font-size:1rem!important;font-weight:600!important;background:var(--navy)!important;color:var(--white)!important;border:0!important;border-radius:4px!important;width:auto!important;padding:.75rem 1.6rem!important;height:auto!important;cursor:pointer}
+.signup .ml-form-embedContainer .ml-form-embedSubmit button.primary:hover{background:var(--slate)!important}
+.signup .ml-form-embedContainer .ml-form-embedSubmit button:focus-visible{outline:3px solid var(--signal)!important;outline-offset:3px}
